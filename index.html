@@ -190,6 +190,28 @@
   .viewer-bar{position:fixed;top:14px;right:18px;left:18px;display:flex;justify-content:space-between;align-items:center;z-index:2;color:#c9cfe3;font-size:.9rem;pointer-events:none}
   .viewer-close{pointer-events:auto;font:inherit;background:#fff;color:var(--indigo);border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
 
+  a.cite{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--muted);white-space:nowrap}
+  a.cite:hover,a.cite:focus-visible{color:var(--alta);border-bottom-color:var(--alta)}
+  .pointer{font-style:italic;color:var(--muted)}
+  .thesis{margin:30px 0 10px}
+  .thesis .day-panel{min-height:0}
+  .thesis .day-panel p+p,.thesis .day-panel ul{margin-top:12px}
+  .thesis .day-panel ul{padding-left:1.1em}
+  .thesis .day-panel li{margin-bottom:8px}
+  .census{margin:18px 0 20px;padding:0}
+  .census .bar{display:grid;grid-template-columns:3.2em 1fr 4.6em;align-items:center;gap:12px;margin:5px 0;font-size:.92rem}
+  .census .yr{color:var(--muted);font-variant-numeric:tabular-nums}
+  .census .track{height:14px;background:var(--cotton);position:relative}
+  .census .fill{position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--indigo)}
+  .census .bar:last-of-type .fill{background:var(--alta)}
+  .census .val{text-align:right;font-variant-numeric:tabular-nums}
+  .census figcaption{font-size:.85rem;color:var(--muted);margin-top:10px}
+  .bib-note{font-size:.92rem;color:var(--muted)}
+  ul.sources.bib{list-style:none;padding-left:0;font-size:.97rem}
+  ul.sources.bib li{padding-left:1.6em;text-indent:-1.6em;margin-bottom:12px}
+  ul.sources.bib li a{text-indent:0}
+  :target{scroll-margin-top:80px}
+  li:target{background:#fff6e0;outline:2px solid var(--turmeric);outline-offset:4px}
   ol.sources{padding-left:1.2em;font-size:.97rem}
   ol.sources li{margin-bottom:12px;padding-left:4px}
 
@@ -262,6 +284,7 @@
 <nav class="toc" aria-label="Chapters">
   <ul>
     <li><a href="#family">The family</a></li>
+    <li><a href="#nath">The Nath community</a></li>
     <li><a href="#riots">October 1946</a></li>
     <li><a href="#dighi">The dighi</a></li>
     <li><a href="#gandhi">Gandhi at Pandit Bari</a></li>
@@ -280,9 +303,7 @@
       <p>Our family home was the <b>Pandit Bari</b> in Kazirkhil, a village in Ramganj thana, Sadar subdivision, Noakhali district, in what is now Lakshmipur District, Bangladesh. The family remembers it as a central building surrounded by many huts and ponds.</p>
       <p>The bari took its name from our great-grandfather, Kashi Nath Pandit.</p>
       <p>By community the family were Yogi Nath, and in Noakhali they bore the name <b>Nath</b>; the title Roy was taken up after the move to Calcutta. The land records enter our grandfather as Pyari Mohan Nath, holder of two khatians in the British-era Cadastral Survey of the Ramganj area, among several Nath households of the same mouza.</p>
-      <h3 class="sub">The Yogi Nath community</h3>
-      <p>The Naths of Bengal take their name and spiritual lineage from the Nath yogis, a Shaiva ascetic order traced to the gurus Matsyendranath and Gorakshanath that grew from around the thirteenth century and was long popular in rural South Asia. In Bengal the tradition was carried by a settled householder community, known as Jugi or Yogi, who lived chiefly by weaving. Colonial surveys found them in large numbers across the eastern districts, Noakhali and Tippera among them, and their songs survive in Bengali folk music as <i>yogi</i> or <i>Nath</i> songs.</p>
-      <p>From the nineteenth century the community pressed for recognition within Hindu society, taking up priestly roles of its own and adopting “Nath” as its public name in place of the older “Jugi”. Several Nath households appear alongside ours in the land records of Ramganj.</p>
+      <p class="pointer">Who the Yogi Naths were, and what Partition did to them, is told in the next chapter, <a href="#nath">The Nath community</a>.</p>
 
       <div class="tree" role="list" aria-label="Family tree">
         <div class="person p-kashi" role="listitem"><b>Kashi Nath Pandit</b><span>Our great-grandfather</span></div>
@@ -300,13 +321,80 @@
     </div>
   </section>
 
+  <section class="chapter" id="nath" aria-labelledby="h-nath">
+    <div class="side"><div class="when">1872–2011</div><div class="where">Yogi Naths of Bengal</div></div>
+    <div>
+      <h2 id="h-nath">The Nath community</h2>
+      <p>The Naths of Bengal take their name and spiritual lineage from the Nath yogis, a Shaiva ascetic order traced to the gurus Matsyendranath and Gorakshanath (<a class="cite" href="#ref-banglapedia">Banglapedia, “Nathism”</a>). In Bengal the tradition was carried by a settled householder community, long called Jugi or Yogi, who lived chiefly by weaving and were most numerous in the eastern districts, Noakhali and Tippera among them (<a class="cite" href="#ref-ondracka">Ondračka 2022</a>). From the early twentieth century the community worked to raise its standing in Hindu society, and a section of it came to claim Brahmin status as “Rudraja” Brahmins (<a class="cite" href="#ref-bordeaux">Bordeaux 2022, 163–96</a>).</p>
+      <p>The fullest history of the community is a doctoral thesis in history by Kamal Biswas, submitted to the University of Kalyani in 2021 under the supervision of Soumitra Kumar Sinha and Sutapa Sengupta. It follows the Naths from the first census of 1872 to 2011, using census reports, the community’s own journals, archives and interviews (<a class="cite" href="#ref-biswas">Biswas 2021, 1–18</a>). The full text can be read free on <a href="https://hdl.handle.net/10603/573680" target="_blank" rel="noopener">Shodhganga</a>. The tabs below summarise it, with page references.</p>
+
+      <div class="days thesis">
+        <div class="day-tabs" role="tablist" aria-label="Summary of the thesis">
+          <button role="tab" id="nt-origins" aria-controls="np-origins" aria-selected="true">Origins</button>
+          <button role="tab" id="nt-status" aria-controls="np-status" aria-selected="false" tabindex="-1">Caste and census</button>
+          <button role="tab" id="nt-noakhali" aria-controls="np-noakhali" aria-selected="false" tabindex="-1">Noakhali</button>
+          <button role="tab" id="nt-partition" aria-controls="np-partition" aria-selected="false" tabindex="-1">After Partition</button>
+          <button role="tab" id="nt-faith" aria-controls="np-faith" aria-selected="false" tabindex="-1">Faith and culture</button>
+        </div>
+
+        <div class="day-panel" id="np-origins" role="tabpanel" aria-labelledby="nt-origins" tabindex="0">
+          <h3>Householders and renouncers</h3>
+          <p>Biswas distinguishes two kinds of Yogi: householders (<i>grihi</i>), who inherit the name Nath from their fathers, and renouncers, who receive it from their guru (<a class="cite" href="#ref-biswas">Biswas 2021, 19–86</a>). On taking up the Nath way, followers set aside their earlier surnames and all wrote “Nath”, which is why the name is shared across the community (<a class="cite" href="#ref-biswas">Biswas 2021, 328</a>).</p>
+          <p>Scholars disagree on where the tradition began. Haraprasad Shastri and Muhammad Shahidullah saw its roots in the Buddhist Sahajiya and tantric schools of Bengal. Biswas finds no firm evidence for an older Shaiva origin elsewhere in India, and concludes that the cult took shape in Bengal around the tenth century before it was absorbed into Shaiva Hinduism (<a class="cite" href="#ref-biswas">Biswas 2021, 327–29</a>). Ondračka argues instead that the Jugi weaving caste itself reached Bengal from the west only in the seventeenth century (<a class="cite" href="#ref-ondracka">Ondračka 2022</a>).</p>
+        </div>
+
+        <div class="day-panel" id="np-status" role="tabpanel" aria-labelledby="nt-status" tabindex="0" hidden>
+          <h3>The fight for standing</h3>
+          <p>The census of 1872 recorded the community as a low caste, and Biswas reads the next century as a long campaign to reverse that verdict, in four phases: 1872–1910, 1911–1947, 1948–1979 and 1980–2011 (<a class="cite" href="#ref-biswas">Biswas 2021, 156–213</a>).</p>
+          <ul>
+            <li>Before the 1901 census, Bharat Chandra Nath, a B.A. student from Noakhali, gathered evidence in the Imperial Library and the Asiatic Society and petitioned the Census Commissioner to record the caste as “Yogi”, with “Nath” for men and “Debi” for women (<a class="cite" href="#ref-biswas">Biswas 2021, 178</a>).</li>
+            <li>Radhagobinda Nath of Comilla answered the colonial ethnographer H. H. Risley in his book <i>The Yogis of Bengal</i> (<a class="cite" href="#ref-biswas">Biswas 2021, 65</a>).</li>
+            <li>On 25 May 1920 W. H. Thompson, Superintendent of Census Operations in Bengal, agreed that the caste could be returned as “Yogi” and that enumerators would enter names as given (<a class="cite" href="#ref-biswas">Biswas 2021, 65–66</a>).</li>
+            <li>Biswas lists 158 surnames now used by Naths in India (<a class="cite" href="#ref-biswas">Biswas 2021, 69</a>). In West Bengal the community is listed 146th of 177 Other Backward Classes (<a class="cite" href="#ref-biswas">Biswas 2021, 76</a>).</li>
+          </ul>
+        </div>
+
+        <div class="day-panel" id="np-noakhali" role="tabpanel" aria-labelledby="nt-noakhali" tabindex="0" hidden>
+          <h3>Noakhali before 1946</h3>
+          <p>Noakhali was one of the strongholds of the community. The Yogi population of the district grew in every census from 1872 to 1931:</p>
+          <figure class="census" aria-label="Yogi population of Noakhali district, 1872 to 1931">
+          <div class="bar"><span class="yr">1872</span><span class="track"><span class="fill" style="--w:48.1%"></span></span><span class="val">33,638</span></div>
+          <div class="bar"><span class="yr">1881</span><span class="track"><span class="fill" style="--w:54.1%"></span></span><span class="val">37,879</span></div>
+          <div class="bar"><span class="yr">1891</span><span class="track"><span class="fill" style="--w:64.3%"></span></span><span class="val">45,001</span></div>
+          <div class="bar"><span class="yr">1901</span><span class="track"><span class="fill" style="--w:67.1%"></span></span><span class="val">46,961</span></div>
+          <div class="bar"><span class="yr">1911</span><span class="track"><span class="fill" style="--w:76.1%"></span></span><span class="val">53,237</span></div>
+          <div class="bar"><span class="yr">1921</span><span class="track"><span class="fill" style="--w:79.8%"></span></span><span class="val">55,860</span></div>
+          <div class="bar"><span class="yr">1931</span><span class="track"><span class="fill" style="--w:94.0%"></span></span><span class="val">65,779</span></div>
+            <figcaption>Yogi population of Noakhali district, by census year. Data from <a class="cite" href="#ref-biswas">Biswas 2021, 53, 58</a>.</figcaption>
+          </figure>
+          <p>Chaumuhani was the district’s great cloth market, and the Chaumuhani Nath Samity organised the weavers who sold there. When the zamindar who owned the market would not provide water, shelter or latrines, the Samity moved the market to the grounds of Begampur High School until he gave way (<a class="cite" href="#ref-biswas">Biswas 2021, 238–39</a>). In 1926 Kshetranath Dalal, a lawyer at the Noakhali court, founded the Noakhali Nath Bank so that Nath cloth traders need not borrow from moneylenders; it opened a Calcutta branch on 4 November 1926 (<a class="cite" href="#ref-biswas">Biswas 2021, 258–59</a>).</p>
+          <p>Biswas attributes the fall in the Yogi population of East Bengal above all to the Noakhali riots, saying “many yogis lost their lives in that riot.” Those who survived left Noakhali and the neighbouring districts in fear (<a class="cite" href="#ref-biswas">Biswas 2021, 60</a>).</p>
+        </div>
+
+        <div class="day-panel" id="np-partition" role="tabpanel" aria-labelledby="nt-partition" tabindex="0" hidden>
+          <h3>Refugees in West Bengal</h3>
+          <p>Most of the community crossed to India around Partition. Nath refugees sold their land and houses at throwaway prices before they left, and many families arrived destitute, a loss that held back the education of the next generation (<a class="cite" href="#ref-biswas">Biswas 2021, 204</a>).</p>
+          <p>They settled in West Bengal, Tripura and Assam. In West Bengal the weavers gathered in Nadia (Ranaghat, Taherpur, Nabadwip) and in Burdwan (Katwa, Kalna, Purbasthali), where they revived handloom weaving with government help; the finer weaving of Dhaka could not be carried across (<a class="cite" href="#ref-biswas">Biswas 2021, 239–40</a>). Refugees had been arriving at Ranaghat since 1946, and volunteers there helped them search for relatives lost on the journey (<a class="cite" href="#ref-biswas">Biswas 2021, 240</a>).</p>
+        </div>
+
+        <div class="day-panel" id="np-faith" role="tabpanel" aria-labelledby="nt-faith" tabindex="0" hidden>
+          <h3>Shiva, Vishnu and the three Naths</h3>
+          <p>The Naths worship Shiva and hold fairs at Shiva Chaturdashi. From the time of Chaitanya many Nath families also took up Vaishnava devotion; Radhagobinda Nath became a leading scholar of Gaudiya Vaishnavism (<a class="cite" href="#ref-biswas">Biswas 2021, 87–155</a>).</p>
+          <p>At the village <i>Tinnath mela</i>, the “three Naths” are to most people Brahma, Vishnu and Shiva, but to the Naths they are Adinath, Matsyendranath and Gorakshanath. The community kept its own funeral custom of burying the dead, the Maynamati and Gopichand ballads, and a tradition of Ayurvedic healers (<a class="cite" href="#ref-biswas">Biswas 2021, 271–326</a>).</p>
+        </div>
+      </div>
+
+      <p class="credit">The thesis is in English. Its census figures are given as Biswas tabulates them, and the 1872 and 1881 counts come from a separate table. Summary © Roy family; the thesis is the work of its author and the University of Kalyani.</p>
+    </div>
+  </section>
+
   <section class="chapter" id="riots" aria-labelledby="h-riots">
     <div class="side"><div class="when">10 October 1946</div><div class="where">Kojagori Lakshmi Puja</div></div>
     <div>
       <h2 id="h-riots">October 1946</h2>
-      <p>On the night of Kojagori Lakshmi Puja, organised mobs attacked Hindu homes at Shahpur Bazar in Ramganj thana. Within days the violence had spread across Ramganj, Begumganj, Lakshmipur and Raipur, and into neighbouring Tippera. Homes were looted and burnt, thousands of Hindus were forcibly converted, and many women were abducted. Survivors fled to relief camps, and many never returned.</p>
-      <p>Ramganj, where the violence began, was the worst-affected area. The government’s preliminary count put the dead at about 200 for the whole district, but large areas were cut off for weeks and many deaths went unrecorded. Our family remembers losing more than a hundred members of its extended kin in these months.</p>
-      <p>Kazirkhil lay, in the words of Gandhi’s secretary Pyarelal, “right in the heart of devastation.”</p>
+      <p>On the night of Kojagori Lakshmi Puja, organised mobs attacked Hindu homes at Shahpur Bazar in Ramganj thana. Within days the violence had spread across Ramganj, Begumganj, Lakshmipur and Raipur, and into neighbouring Tippera. Homes were looted and burnt, thousands of Hindus were forcibly converted, and many women were abducted. Survivors fled to relief camps, and many never returned (<a class="cite" href="#ref-ghosh">Ghosh 2011</a>).</p>
+      <p>Ramganj, where the violence began, was the worst-affected area. The government’s preliminary count put the dead at about 200 for the whole district, but large areas were cut off for weeks and many deaths went unrecorded (<a class="cite" href="#ref-ghosh">Ghosh 2011</a>). Our family remembers losing more than a hundred members of its extended kin in these months.</p>
+      <p>Kazirkhil lay, in the words of Gandhi’s secretary Pyarelal, “right in the heart of devastation” (<a class="cite" href="#ref-pyarelal">Pyarelal 1956</a>).</p>
     </div>
   </section>
 
@@ -325,7 +413,7 @@
     <div class="side"><div class="when">14–20 November 1946</div><div class="where">Pandit Bari, Kazirkhil</div></div>
     <div>
       <h2 id="h-gandhi">Gandhi at Pandit Bari</h2>
-      <p>Mahatma Gandhi reached Noakhali on 7 November 1946 and moved his camp from village to village. On 14 November he came to Kazirkhil and lived for six days in the house of Kashi Nath Pandit, our Pandit Bari. The house had been partly wrecked and stood empty; his volunteers cleaned it and made it fit to live in. Prayer meetings were held each evening in its compound.</p>
+      <p>Mahatma Gandhi reached Noakhali on 7 November 1946 and moved his camp from village to village. On 14 November he came to Kazirkhil and lived for six days in the house of Kashi Nath Pandit, our Pandit Bari. The house had been partly wrecked and stood empty; his volunteers cleaned it and made it fit to live in. Prayer meetings were held each evening in its compound (<a class="cite" href="#ref-bose">Bose 1953, ch. 8</a>; <a class="cite" href="#ref-pyarelal">Pyarelal 1956, 30–31</a>).</p>
 
       <figure class="still">
         <img src="assets/gandhi-noakhali-1946.jpg" alt="Gandhi, staff in hand, walking in sandals along a narrow raised path through water hyacinth in Noakhali" width="989" height="953" loading="lazy">
@@ -347,9 +435,9 @@
       </div>
 
       <blockquote>“The more I go about in these parts, the more I find that your worst enemy is fear.”
-        <footer>Gandhi, prayer meeting at Kazirkhil, 18 November 1946</footer></blockquote>
+        <footer>Gandhi, prayer meeting at Kazirkhil, 18 November 1946 (<a class="cite" href="#ref-cwmg">CWMG 86</a>)</footer></blockquote>
 
-      <p>Kazirkhil remained the headquarters of the Gandhi relief camps in Noakhali for months afterwards, and Gandhi used it as his postal address into February 1947.</p>
+      <p>Kazirkhil remained the headquarters of the Gandhi relief camps in Noakhali for months afterwards, and Gandhi used it as his postal address into February 1947 (<a class="cite" href="#ref-cwmg">CWMG 86</a>; <a class="cite" href="#ref-manubehn">M. Gandhi 1964</a>).</p>
 
       <p class="watch">Watch: <a href="https://www.youtube.com/watch?v=mJ22RGomMwg" target="_blank" rel="noopener">The finest hour: Noakhali, 1946</a>, a documentary on Gandhi’s Noakhali mission by the Press Information Bureau, Government of India.</p>
 
@@ -408,21 +496,30 @@
     <div class="side"><div class="when">Sources</div></div>
     <div>
       <h2 id="h-sources">Sources</h2>
-      <ol class="sources">
-        <li>Nirmal Kumar Bose, <i>My Days with Gandhi</i> (Calcutta: Nishana, 1953), ch. VIII, “Kazirkhil,” where the host is named as “Kashi Pundit.” <a href="https://archive.org/details/dli.ernet.54368">Read on the Internet Archive</a></li>
-        <li>Pyarelal, <i>Mahatma Gandhi: The Last Phase</i>, Vol. I, Book 2 (Ahmedabad: Navajivan, 1956), pp. 30–31 and plates. <a href="https://archive.org/details/okNS_mahatma-gandhi-vol-9-book-2-the-last-phase-part-1-by-pyarelal-nava-jivan-publishing-house-ahmad">Read on the Internet Archive</a></li>
-        <li><i>The Collected Works of Mahatma Gandhi</i>, Vol. 86 (Publications Division, Government of India), items 150–167. <a href="https://archive.org/details/HindSwaraj-CWMG-086">Read on the Internet Archive</a></li>
-        <li>Manubehn Gandhi, <i>The Lonely Pilgrim: Gandhiji’s Noakhali Pilgrimage</i> (Ahmedabad: Navajivan, 1964). <a href="https://archive.org/details/lonelypilgrimgan00gand">Read on the Internet Archive</a></li>
-        <li>Biswaroop Ghosh, “Religion and Politics in Bengal: The Noakhali Carnage 1946–47,” <i>Proceedings of the Indian History Congress</i> 72, Part I (2011): 936–946. <a href="https://www.jstor.org/stable/44146785">JSTOR</a></li>
-        <li>“Gandhi in Noakhali, 1946,” filmstrip still, Gandhi Smarak Sangrahalaya Samiti, Bombay, c. 1950. <a href="https://commons.wikimedia.org/wiki/File:Gandhi_in_Noakhali,_1946_cropped.jpg">Wikimedia Commons</a></li>
-        <li>Kamal Biswas, <i>The Nath Community of Bengal: A Historical Study, 1872 to 2011</i>, PhD thesis, University of Kalyani, 2021. <a href="https://hdl.handle.net/10603/573680" target="_blank" rel="noopener">Shodhganga</a></li>
-        <li>Lubomír Ondračka, “The Search for the Jugi Caste in Pre-Colonial Bengal” (2022). <a href="https://explorer.cuni.cz/publication/609504" target="_blank" rel="noopener">Charles University</a></li>
-        <li>“Nathism,” <i>Banglapedia: National Encyclopedia of Bangladesh</i>. <a href="https://en.banglapedia.org/index.php?title=Nathism" target="_blank" rel="noopener">Banglapedia</a></li>
-        <li>Press Information Bureau, Government of India, <i>The finest hour: Noakhali, 1946</i> (video). <a href="https://www.youtube.com/watch?v=mJ22RGomMwg" target="_blank" rel="noopener">YouTube</a></li>
-        <li>Cadastral Survey (CS) record of rights, Ramganj thana, Noakhali district.</li>
-        <li>Certificate of registration of refugees, Government of West Bengal, 1950. Roy family papers.</li>
-        <li>Family memory of Gyanoda Sundari and Dwijendra Lal Roy.</li>
-      </ol>
+      <p class="bib-note">Short references in the text, such as (Biswas 2021, 60), link to the full entries below. Page numbers are those printed in each work.</p>
+      <h3 class="sub">Published works</h3>
+      <ul class="sources bib">
+        <li id="ref-banglapedia">“Nathism.” In <i>Banglapedia: National Encyclopedia of Bangladesh</i>. Dhaka: Asiatic Society of Bangladesh. Online edition. <a href="https://en.banglapedia.org/index.php?title=Nathism" target="_blank" rel="noopener">Banglapedia</a></li>
+        <li id="ref-biswas">Biswas, Kamal. “The Nath Community of Bengal: A Historical Study (1872–2011).” PhD thesis, Department of History, University of Kalyani, 2021. Supervised by Soumitra Kumar Sinha and Sutapa Sengupta. Shodhganga@INFLIBNET. <a href="https://hdl.handle.net/10603/573680" target="_blank" rel="noopener">hdl.handle.net/10603/573680</a></li>
+        <li id="ref-bordeaux">Bordeaux, Joel. “Back When We Were Brahmins: Historical and Caste Critique among Bengali Householder Nāths.” In <i>The Power of the Nath Yogis: Yogic Charisma, Political Influence and Social Authority</i>, edited by Daniela Bevilacqua and Eloisa Stuparich, 163–96. Amsterdam: Amsterdam University Press, 2022. <a href="https://doi.org/10.1017/9789048552450.008" target="_blank" rel="noopener">doi:10.1017/9789048552450.008</a></li>
+        <li id="ref-bose">Bose, Nirmal Kumar. <i>My Days with Gandhi</i>. Calcutta: Nishana, 1953. Chapter 8, “Kazirkhil,” names the host as “Kashi Pundit.” <a href="https://archive.org/details/dli.ernet.54368" target="_blank" rel="noopener">Internet Archive</a></li>
+        <li id="ref-cwmg">Gandhi, M. K. <i>The Collected Works of Mahatma Gandhi</i>. Vol. 86. New Delhi: Publications Division, Government of India. Items 150–167. <a href="https://archive.org/details/HindSwaraj-CWMG-086" target="_blank" rel="noopener">Internet Archive</a></li>
+        <li id="ref-manubehn">Gandhi, Manubehn. <i>The Lonely Pilgrim: Gandhiji’s Noakhali Pilgrimage</i>. Ahmedabad: Navajivan, 1964. <a href="https://archive.org/details/lonelypilgrimgan00gand" target="_blank" rel="noopener">Internet Archive</a></li>
+        <li id="ref-ghosh">Ghosh, Biswaroop. “Religion and Politics in Bengal: The Noakhali Carnage 1946–47.” <i>Proceedings of the Indian History Congress</i> 72, pt. 1 (2011): 936–46. <a href="https://www.jstor.org/stable/44146785" target="_blank" rel="noopener">JSTOR</a></li>
+        <li id="ref-ondracka">Ondračka, Lubomír. “The Search for the Jugi Caste in Pre-Colonial Bengal.” Faculty of Arts, Charles University, Prague, 2022. <a href="https://explorer.cuni.cz/publication/609504" target="_blank" rel="noopener">Charles University</a></li>
+        <li id="ref-pyarelal">Pyarelal. <i>Mahatma Gandhi: The Last Phase</i>. Vol. 1, book 2. Ahmedabad: Navajivan, 1956. Pages 30–31 and plates facing p. 64. <a href="https://archive.org/details/okNS_mahatma-gandhi-vol-9-book-2-the-last-phase-part-1-by-pyarelal-nava-jivan-publishing-house-ahmad" target="_blank" rel="noopener">Internet Archive</a></li>
+      </ul>
+      <h3 class="sub">Images and film</h3>
+      <ul class="sources bib">
+        <li id="ref-commons">Gandhi Smarak Sangrahalaya Samiti. “Gandhi in Noakhali, 1946.” Filmstrip still, Bombay, c. 1950. Scanned by Yann, cropped by Lingzhi2. <a href="https://commons.wikimedia.org/wiki/File:Gandhi_in_Noakhali,_1946_cropped.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li>
+        <li id="ref-pib">Press Information Bureau, Government of India. <i>The Finest Hour: Noakhali, 1946</i>. Video. <a href="https://www.youtube.com/watch?v=mJ22RGomMwg" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+      <h3 class="sub">Records and family papers</h3>
+      <ul class="sources bib">
+        <li id="ref-cs">Cadastral Survey (CS) record of rights, Ramganj thana, Noakhali district.</li>
+        <li id="ref-cert">Government of West Bengal. Certificate of registration of refugees, 1950. Roy family papers.</li>
+        <li id="ref-family">Family memory of Gyanoda Sundari and Dwijendra Lal Roy.</li>
+      </ul>
     </div>
   </section>
 
@@ -506,7 +603,7 @@
     18: ['A day of silence', 'On his weekly day of silence he plans the “one village, one worker” mission. At evening prayer he says refugees should return only when one Hindu and one Muslim in each village pledge their safety.'],
     20: ['Departure', 'At 11:37 in the morning he leaves the house of Kashi Nath Pandit by boat for Srirampur, about four miles away along a canal choked with water hyacinth.']
   };
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.day-tabs [role="tab"]'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.day-tabs [role="tab"][data-day]'));
   var panel = document.getElementById('day-panel');
   function select(tab) {
     tabs.forEach(function (t) { var on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; });
@@ -530,6 +627,27 @@
   document.getElementById('open-viewer').addEventListener('click', function () { stage.classList.remove('zoomed'); dlg.showModal(); });
   document.getElementById('close-viewer').addEventListener('click', function () { dlg.close(); });
   stage.addEventListener('click', function (e) { if (e.target.closest('.protected')) stage.classList.toggle('zoomed'); else dlg.close(); });
+})();
+
+// Thesis summary tabs
+(function(){
+  const list = document.querySelector('.thesis [role=tablist]'); if(!list) return;
+  const tabs = [...list.querySelectorAll('[role=tab]')];
+  function show(t, focus){
+    tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
+    if(focus) t.focus();
+  }
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>show(t));
+    t.addEventListener('keydown',e=>{
+      let j=null;
+      if(e.key==='ArrowRight') j=(i+1)%tabs.length;
+      else if(e.key==='ArrowLeft') j=(i-1+tabs.length)%tabs.length;
+      else if(e.key==='Home') j=0; else if(e.key==='End') j=tabs.length-1;
+      if(j!==null){e.preventDefault();show(tabs[j],true);}
+    });
+  });
 })();
 </script>
 </body>
