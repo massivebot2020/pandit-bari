@@ -102,6 +102,13 @@
 
   /* Gandhi days, interactive */
   .days{margin:34px 0}
+  h3.sub{font-size:1.6rem;margin:46px 0 16px}
+  .departure{display:grid;grid-template-columns:1.9fr 1fr;gap:18px;align-items:end}
+  .departure figure{margin:0}
+  .departure .protected img{border:8px solid #fff;box-shadow:0 10px 26px -14px rgba(29,37,69,.45)}
+  .departure figcaption{margin-top:10px}
+  .credit{font-size:.88rem;color:var(--muted);margin-top:14px}
+  @media (max-width:700px){.departure{grid-template-columns:1fr}}
   .byline{font-style:italic;color:var(--muted);margin:-12px 0 22px}
   .day-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
   .day-tabs button{font:inherit;font-size:.95rem;cursor:pointer;background:transparent;color:var(--indigo);
@@ -319,9 +326,22 @@
       </div>
 
       <figure class="photo">
-        <div class="protected"><img src="assets/kazirkhil-camp-1946.jpg" alt="The Pandit Bari at Kazirkhil in November 1946: a plastered building with arched windows, with thatched huts beside it" width="466" height="503" loading="lazy"></div>
+        <div class="protected"><img src="assets/kazirkhil-camp-1946.jpg?v=2" alt="The Pandit Bari at Kazirkhil in November 1946: a plastered building with arched windows, with thatched huts beside it" width="466" height="440" loading="lazy"></div>
         <figcaption><b>The Pandit Bari, Kazirkhil, November 1946</b>, identified by the family. Published as “Breaking up his camp at Kazirkhil” in Pyarelal, <i>Mahatma Gandhi: The Last Phase</i>, Vol. I, Book 2 (Navajivan, 1956), plate facing p. 64.</figcaption>
       </figure>
+
+      <h3 class="sub">Leaving Kazirkhil, 20 November 1946</h3>
+      <div class="departure">
+        <figure>
+          <div class="protected"><img src="assets/kazirkhil-departure-1946.jpg" alt="A crowd in white gathered at the water's edge beside a country boat with a bamboo hood, Kazirkhil" width="1000" height="452" loading="lazy"></div>
+          <figcaption>The camp breaks up at Kazirkhil as Gandhi’s boat is readied for Srirampur.</figcaption>
+        </figure>
+        <figure>
+          <div class="protected"><img src="assets/ramganj-bridge-1946.jpg" alt="A small country boat in a canal choked with water hyacinth, passing toward a bridge" width="520" height="347" loading="lazy"></div>
+          <figcaption>The boat passes under the Ramganj bridge, “in the direction of Srirampur.”</figcaption>
+        </figure>
+      </div>
+      <p class="credit">Photographs published in Pyarelal, <i>Mahatma Gandhi: The Last Phase</i>, Vol. I, Book 2 (Navajivan, 1956), plate facing p. 64, captioned “Many voices were husky, many eyes dim with tears.”</p>
     </div>
   </section>
 
