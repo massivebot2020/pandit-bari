@@ -83,18 +83,26 @@
   p{margin:0 0 1.1em}
 
   /* family thread */
-  .tree{margin:34px 0 10px;padding:0;list-style:none;position:relative}
-  .tree::before{content:"";position:absolute;left:11px;top:14px;bottom:30px;border-left:3px dashed var(--turmeric)}
-  .tree li{position:relative;padding:0 0 22px 44px}
-  .tree li::before{content:"";position:absolute;left:3px;top:8px;width:19px;height:19px;border-radius:50%;
-    background:var(--cotton);border:3px solid var(--indigo)}
-  .tree li.anchor::before{background:var(--alta);border-color:var(--alta)}
-  .tree b{font-family:"Tiro Bangla",serif;font-weight:400;font-size:1.45rem;display:block;line-height:1.25}
-  .tree span{color:var(--muted);font-size:.95rem}
-  .tree .bn{font-size:1rem;margin-left:8px}
+  .tree{margin:38px 0 10px;display:grid;gap:34px;justify-items:center;max-width:560px}
+  .tree .gen{position:relative;display:flex;justify-content:center;gap:18px;width:100%}
+  .tree .gen + .gen::before{content:"";position:absolute;top:-34px;left:50%;height:34px;border-left:3px dashed var(--turmeric)}
+  .tree .children{gap:22px}
+  .tree .children::after{content:"";position:absolute;top:-12px;left:25%;right:25%;border-top:3px dashed var(--turmeric)}
+  .tree .children::before{height:22px !important}
+  .tree .children .person{position:relative;flex:1;max-width:240px}
+  .tree .children .person::before{content:"";position:absolute;top:-15px;left:50%;height:15px;border-left:3px dashed var(--turmeric)}
+  .tree .couple{display:flex;align-items:center;gap:14px}
+  .tree .amp{font-family:"Tiro Bangla",serif;font-size:1.6rem;color:var(--alta)}
+  .tree .person{background:#fff;border:1.5px solid var(--line);padding:12px 18px;text-align:center;min-width:170px}
+  .tree .person.anchor{border:2px solid var(--alta)}
+  .tree b{font-family:"Tiro Bangla",serif;font-weight:400;font-size:1.35rem;display:block;line-height:1.25}
+  .tree i{display:block;font-style:normal;font-family:"Tiro Bangla",serif;color:var(--muted);font-size:.95rem}
+  .tree span{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
+  @media (max-width:560px){.tree .couple{flex-direction:column;gap:6px}.tree .person{min-width:0;padding:10px 12px}.tree b{font-size:1.15rem}}
 
   /* Gandhi days, interactive */
   .days{margin:34px 0}
+  .byline{font-style:italic;color:var(--muted);margin:-12px 0 22px}
   .day-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
   .day-tabs button{font:inherit;font-size:.95rem;cursor:pointer;background:transparent;color:var(--indigo);
     border:1.5px dashed var(--indigo-2);border-radius:999px;padding:6px 16px;transition:background .2s,color .2s}
@@ -220,6 +228,7 @@
   <ul>
     <li><a href="#family">The family</a></li>
     <li><a href="#riots">October 1946</a></li>
+    <li><a href="#dighi">The dighi</a></li>
     <li><a href="#gandhi">Gandhi at Pandit Bari</a></li>
     <li><a href="#refuge">Refuge</a></li>
     <li><a href="#sources">Sources</a></li>
@@ -234,14 +243,23 @@
     <div>
       <h2 id="h-family">The family</h2>
       <p>Our family home was the <b>Pandit Bari</b> in Kazirkhil, a village in Ramganj thana, Sadar subdivision, Noakhali district, in what is now Lakshmipur District, Bangladesh. The family remembers it as a central building surrounded by many huts and ponds.</p>
-      <p>The bari took its name from Kashi Pundit, remembered in the family as our great-grandfather or one of his brothers.</p>
-      <ul class="tree">
-        <li><b>Kashi Pundit</b><span>Elder of the Pandit Bari</span></li>
-        <li><b>Pyarimohan Roy <span class="bn" lang="bn">প্যারীমোহন রায়</span></b><span>Our grandfather, head of the family</span></li>
-        <li><b>Gyanoda Sundari</b><span>Our grandmother</span></li>
-        <li><b>Kanai Lal Roy <span class="bn" lang="bn">কানাইলাল রায়</span></b><span>Their elder son</span></li>
-        <li class="anchor"><b>Dwijendra Lal Roy <span class="bn" lang="bn">দ্বিজেন্দ্রলাল রায়</span></b><span>Their younger son, our father</span></li>
-      </ul>
+      <p>The bari took its name from our great-grandfather, Kashi Pandit.</p>
+      <div class="tree" role="list" aria-label="Family tree">
+        <div class="gen" role="listitem">
+          <div class="person"><b>Kashi Pandit</b><span>Our great-grandfather</span></div>
+        </div>
+        <div class="gen" role="listitem">
+          <div class="couple">
+            <div class="person"><b>Pyarimohan Roy</b><i lang="bn">প্যারীমোহন রায়</i><span>Our grandfather</span></div>
+            <div class="amp" aria-hidden="true">&amp;</div>
+            <div class="person"><b>Gyanoda Sundari</b><span>Our grandmother</span></div>
+          </div>
+        </div>
+        <div class="gen children" role="listitem">
+          <div class="person"><b>Kanai Lal Roy</b><i lang="bn">কানাইলাল রায়</i><span>Elder son</span></div>
+          <div class="person anchor"><b>Dwijendra Lal Roy</b><i lang="bn">দ্বিজেন্দ্রলাল রায়</i><span>Younger son, our father</span></div>
+        </div>
+      </div>
       <figure class="portrait">
         <div class="protected"><img src="assets/kanai-lal-dwijendra-kazirkhil.jpg" alt="Two boys standing on a village path under coconut palms: the elder, Kanai Lal Roy, with his arm around his smiling younger brother, Dwijendra Lal Roy" width="900" height="1353" loading="lazy"></div>
         <figcaption>Kanai Lal Roy and his younger brother Dwijendra Lal Roy, Kazirkhil, Noakhali. Undated family photograph, restored.</figcaption>
@@ -259,11 +277,22 @@
     </div>
   </section>
 
+  <section class="chapter" id="dighi" aria-labelledby="h-dighi">
+    <div class="side"><div class="when">October 1946</div><div class="where">Pandit Bari, Kazirkhil</div></div>
+    <div>
+      <h2 id="h-dighi">The day at the dighi</h2>
+      <p class="byline">As Gyanoda Sundari told it</p>
+      <p>When the mob came to Kazirkhil in October 1946, the family had nowhere to run. Those who could escape fled into the dighi beside the Pandit Bari and swam to its middle, out of reach of the attackers on the banks. Only a few lived through that day.</p>
+      <p>No help came. The police stayed away through the whole day and arrived only at evening. Their first act was to raise their guns at the survivors in the water and threaten to shoot. The women and children screamed and begged, and only after that were they allowed to come ashore.</p>
+      <p>Pyarimohan Roy had been struck so hard that his head was split open down the middle. He survived. So did Gyanoda Sundari and their sons, Kanai Lal and Dwijendra Lal, among the very few of the wider family who came through that day alive.</p>
+    </div>
+  </section>
+
   <section class="chapter" id="gandhi" aria-labelledby="h-gandhi">
     <div class="side"><div class="when">14–20 November 1946</div><div class="where">Pandit Bari, Kazirkhil</div></div>
     <div>
       <h2 id="h-gandhi">Gandhi at Pandit Bari</h2>
-      <p>Mahatma Gandhi reached Noakhali on 7 November 1946 and moved his camp from village to village. On 14 November he came to Kazirkhil and lived for six days in the house of Kashi Pundit, our Pandit Bari. The house had been partly wrecked and stood empty; his volunteers cleaned it and made it fit to live in. Prayer meetings were held each evening in its compound.</p>
+      <p>Mahatma Gandhi reached Noakhali on 7 November 1946 and moved his camp from village to village. On 14 November he came to Kazirkhil and lived for six days in the house of Kashi Pandit, our Pandit Bari. The house had been partly wrecked and stood empty; his volunteers cleaned it and made it fit to live in. Prayer meetings were held each evening in its compound.</p>
 
       <div class="days">
         <div class="day-tabs" role="tablist" aria-label="Days at Kazirkhil">
@@ -327,10 +356,11 @@
     <div>
       <h2 id="h-sources">Sources</h2>
       <ol class="sources">
-        <li>Nirmal Kumar Bose, <i>My Days with Gandhi</i> (Calcutta: Nishana, 1953), ch. VIII, “Kazirkhil.” <a href="https://archive.org/details/dli.ernet.54368">Read on the Internet Archive</a></li>
+        <li>Nirmal Kumar Bose, <i>My Days with Gandhi</i> (Calcutta: Nishana, 1953), ch. VIII, “Kazirkhil,” where the host is named as “Kashi Pundit.” <a href="https://archive.org/details/dli.ernet.54368">Read on the Internet Archive</a></li>
         <li>Pyarelal, <i>Mahatma Gandhi: The Last Phase</i>, Vol. I, Book 2 (Ahmedabad: Navajivan, 1956), pp. 30–31 and plates. <a href="https://archive.org/details/okNS_mahatma-gandhi-vol-9-book-2-the-last-phase-part-1-by-pyarelal-nava-jivan-publishing-house-ahmad">Read on the Internet Archive</a></li>
         <li><i>The Collected Works of Mahatma Gandhi</i>, Vol. 86 (Publications Division, Government of India), items 150–167. <a href="https://archive.org/details/HindSwaraj-CWMG-086">Read on the Internet Archive</a></li>
         <li>Manubehn Gandhi, <i>The Lonely Pilgrim: Gandhiji’s Noakhali Pilgrimage</i> (Ahmedabad: Navajivan, 1964). <a href="https://archive.org/details/lonelypilgrimgan00gand">Read on the Internet Archive</a></li>
+        <li>Biswaroop Ghosh, “Religion and Politics in Bengal: The Noakhali Carnage 1946–47,” <i>Proceedings of the Indian History Congress</i> 72, Part I (2011): 936–946. <a href="https://www.jstor.org/stable/44146785">JSTOR</a></li>
         <li>Certificate of registration of refugees, Government of West Bengal, 1950. Roy family papers.</li>
         <li>Family memory of Gyanoda Sundari and Dwijendra Lal Roy.</li>
       </ol>
@@ -415,7 +445,7 @@
     16: ['Ministers at the bari', 'Ministers of the Bengal government meet him at Kazirkhil to discuss the return and rehabilitation of refugees.'],
     17: ['Dasgharia', 'He visits nearby Dasgharia, where women who had been forcibly converted greet him with Ramdhun.'],
     18: ['A day of silence', 'On his weekly day of silence he plans the “one village, one worker” mission. At evening prayer he says refugees should return only when one Hindu and one Muslim in each village pledge their safety.'],
-    20: ['Departure', 'At 11:37 in the morning he leaves the house of Kashi Pundit by boat for Srirampur, about four miles away along a canal choked with water hyacinth.']
+    20: ['Departure', 'At 11:37 in the morning he leaves the house of Kashi Pandit by boat for Srirampur, about four miles away along a canal choked with water hyacinth.']
   };
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.day-tabs [role="tab"]'));
   var panel = document.getElementById('day-panel');
