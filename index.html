@@ -83,23 +83,30 @@
   p{margin:0 0 1.1em}
 
   /* family thread */
-  .tree{margin:38px 0 10px;display:grid;gap:34px;justify-items:center;max-width:560px}
-  .tree .gen{position:relative;display:flex;justify-content:center;gap:18px;width:100%}
-  .tree .gen + .gen::before{content:"";position:absolute;top:-34px;left:50%;height:34px;border-left:3px dashed var(--turmeric)}
-  .tree .children{gap:22px}
-  .tree .children::after{content:"";position:absolute;top:-12px;left:25%;right:25%;border-top:3px dashed var(--turmeric)}
-  .tree .children::before{height:22px !important}
-  .tree .children .person{position:relative;flex:1;max-width:240px}
-  .tree .children .person::before{content:"";position:absolute;top:-15px;left:50%;height:15px;border-left:3px dashed var(--turmeric)}
-  .tree .couple{display:flex;align-items:center;gap:14px}
-  .tree .amp{font-family:"Tiro Bangla",serif;font-size:1.6rem;color:var(--alta)}
-  .tree .person{background:#fff;border:1.5px solid var(--line);padding:12px 18px;text-align:center;min-width:170px}
+  .tree{--gap:44px;--row:46px;margin:38px 0 10px;max-width:580px;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gap);row-gap:var(--row);align-items:center}
+  .tree .person{position:relative;z-index:1;background:#fff;border:1.5px solid var(--line);padding:12px 14px;text-align:center;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
   .tree .person.anchor{border:2px solid var(--alta)}
-  .tree b{font-family:"Tiro Bangla",serif;font-weight:400;font-size:1.35rem;display:block;line-height:1.25}
+  .tree .p-kashi{grid-column:1;grid-row:1}
+  .tree .p-pyari{grid-column:1;grid-row:2}
+  .tree .p-gyanoda{grid-column:2;grid-row:2}
+  .tree .p-kanai{grid-column:1;grid-row:3}
+  .tree .p-dwijendra{grid-column:2;grid-row:3}
+  /* father to son */
+  .tree .p-kashi::after{content:"";position:absolute;left:50%;top:100%;height:var(--row);border-left:3px dashed var(--turmeric)}
+  /* marriage line, and the drop to the children */
+  .tree .marriage{grid-column:1/-1;grid-row:2;align-self:stretch;position:relative;pointer-events:none}
+  .tree .marriage::before{content:"";position:absolute;top:50%;left:calc(50% - var(--gap)/2);width:var(--gap);border-top:3px solid var(--alta)}
+  .tree .marriage::after{content:"";position:absolute;left:50%;top:50%;height:calc(50% + var(--row)/2);border-left:3px dashed var(--turmeric)}
+  .tree .marriage em{position:absolute;left:50%;top:50%;transform:translate(-50%,-115%);font:400 normal 1.35rem/1 "Tiro Bangla",serif;color:var(--alta)}
+  /* bar joining the children */
+  .tree .sibling-bar{grid-column:1/-1;grid-row:3;align-self:start;position:relative;pointer-events:none}
+  .tree .sibling-bar::before{content:"";position:absolute;top:calc(var(--row)/-2);left:calc(25% - var(--gap)/4);right:calc(25% - var(--gap)/4);border-top:3px dashed var(--turmeric)}
+  .tree .child::before{content:"";position:absolute;left:50%;bottom:100%;height:calc(var(--row)/2);border-left:3px dashed var(--turmeric)}
+  .tree b{font-family:"Tiro Bangla",serif;font-weight:400;font-size:1.3rem;display:block;line-height:1.25}
   .tree i{display:block;font-style:normal;font-family:"Tiro Bangla",serif;color:var(--muted);font-size:.95rem}
-  .tree .note-sm{font-style:italic;font-size:.8rem}
   .tree span{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
-  @media (max-width:560px){.tree .couple{flex-direction:column;gap:6px}.tree .person{min-width:0;padding:10px 12px}.tree b{font-size:1.15rem}}
+  .tree .note-sm{font-style:italic;font-size:.78rem;line-height:1.35;margin-top:4px}
+  @media (max-width:560px){.tree{--gap:26px;--row:40px}.tree .person{padding:10px 8px}.tree b{font-size:1.08rem}.tree span{font-size:.8rem}}
 
   /* Gandhi days, interactive */
   .days{margin:34px 0}
@@ -257,20 +264,13 @@
       <p>The bari took its name from our great-grandfather, Kashi Nath Pandit.</p>
       <p>By community the family were Yogi Nath, and in Noakhali they bore the name <b>Nath</b>; the title Roy was taken up after the move to Calcutta. The land records enter our grandfather as Pyari Mohan Nath, holder of two khatians in the British-era Cadastral Survey of the Ramganj area, among several Nath households of the same mouza.</p>
       <div class="tree" role="list" aria-label="Family tree">
-        <div class="gen" role="listitem">
-          <div class="person"><b>Kashi Nath Pandit</b><span>Our great-grandfather</span></div>
-        </div>
-        <div class="gen" role="listitem">
-          <div class="couple">
-            <div class="person"><b>Pyari Mohan Nath</b><i lang="bn">প্যারীমোহন নাথ</i><span>Our grandfather</span><span class="note-sm">(the title Roy was taken up in Calcutta)</span></div>
-            <div class="amp" aria-hidden="true">&amp;</div>
-            <div class="person"><b>Gyanoda Sundari</b><span>Our grandmother</span></div>
-          </div>
-        </div>
-        <div class="gen children" role="listitem">
-          <div class="person"><b>Kanai Lal Roy</b><i lang="bn">কানাইলাল রায়</i><span>Elder son</span></div>
-          <div class="person anchor"><b>Dwijendra Lal Roy</b><i lang="bn">দ্বিজেন্দ্রলাল রায়</i><span>Younger son, our father</span></div>
-        </div>
+        <div class="person p-kashi" role="listitem"><b>Kashi Nath Pandit</b><span>Our great-grandfather</span></div>
+        <div class="person p-pyari" role="listitem"><b>Pyari Mohan Nath</b><i lang="bn">প্যারীমোহন নাথ</i><span>Our grandfather</span><span class="note-sm">(the title Roy was taken up in Calcutta)</span></div>
+        <div class="person p-gyanoda" role="listitem"><b>Gyanoda Sundari</b><span>Our grandmother</span></div>
+        <div class="marriage" aria-hidden="true"><em>&amp;</em></div>
+        <div class="sibling-bar" aria-hidden="true"></div>
+        <div class="person child p-kanai" role="listitem"><b>Kanai Lal Roy</b><i lang="bn">কানাইলাল রায়</i><span>Elder son</span></div>
+        <div class="person child p-dwijendra anchor" role="listitem"><b>Dwijendra Lal Roy</b><i lang="bn">দ্বিজেন্দ্রলাল রায়</i><span>Younger son, our father</span></div>
       </div>
       <figure class="portrait">
         <div class="protected"><img src="assets/kanai-lal-dwijendra-kazirkhil.jpg" alt="Two boys standing on a village path under coconut palms: the elder, Kanai Lal Roy, with his arm around his smiling younger brother, Dwijendra Lal Roy" width="900" height="1353" loading="lazy"></div>
